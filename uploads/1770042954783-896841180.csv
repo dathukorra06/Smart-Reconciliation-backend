@@ -1,0 +1,31 @@
+Transaction ID,Amount,Reference Number,Date,Description,Customer Name,Notes
+TXN301,1500.00,REF2024001,2024-01-15,Exact Match Test,John Doe,Should match system TXN001
+TXN302,2530.50,REF2024002,2024-01-16,Partial Match - 1.2% variance,Jane Smith,Should partially match TXN002
+TXN303,3150.00,REF2024003,2024-01-17,No Match - Wrong Amount,Bob Johnson,Won't match TXN003
+TXN304,1800.00,REF2024304,2024-01-18,No Match - Wrong Ref,Alice Brown,Won't match - different reference
+TXN305,4500.25,REF2024005,2024-01-19,Exact Match Test,Charlie Davis,Should match TXN005
+TXN401,2500.00,REF2024401,2024-04-10,New Transaction,Emma Watson,New record - no system match
+TXN402,3500.00,REF2024402,2024-04-11,New Transaction,Tom Hardy,New record - no system match
+TXN403,4500.00,REF2024403,2024-04-12,New Transaction,Chris Evans,New record - no system match
+TXN404,5500.00,REF2024404,2024-04-13,New Transaction,Scarlett Johansson,New record - no system match
+TXN405,6500.00,REF2024405,2024-04-14,New Transaction,Robert Downey Jr,New record - no system match
+TXN301,1500.00,REF2024001,2024-01-15,DUPLICATE TEST,John Doe,Duplicate of first entry
+TXN501,7200.00,REF2024501,2024-05-01,High Value Transaction,Benedict Cumberbatch,Premium customer
+TXN502,8300.50,REF2024502,2024-05-02,Enterprise Payment,Tom Hiddleston,Enterprise plan
+TXN503,9100.75,REF2024503,2024-05-03,Corporate Deal,Chris Hemsworth,Corporate account
+TXN103,4545.00,REF2024103,2024-02-07,Partial Match - 0.98% variance,Jim Halpert,Should partially match system
+TXN601,3200.00,REF2024601,2024-06-01,Monthly Subscription,Mark Ruffalo,Recurring payment
+TXN602,4100.00,REF2024602,2024-06-02,Annual License,Jeremy Renner,Yearly renewal
+TXN603,5200.00,REF2024603,2024-06-03,Service Package,Paul Rudd,Service bundle
+TXN108,2960.00,REF2024108,2024-02-12,Partial Match - 0.51% variance,Oscar Martinez,Should partially match system
+TXN701,1800.00,REF2024701,2024-07-01,Training Fee,Brie Larson,Training session
+TXN702,2900.00,REF2024702,2024-07-02,Consulting,Chadwick Boseman,Professional service
+TXN703,3800.00,REF2024703,2024-07-03,Support Package,Don Cheadle,Technical support
+TXN704,4700.00,REF2024704,2024-07-04,Premium Support,Karen Gillan,Premium tier
+TXN705,5600.00,REF2024705,2024-07-05,Enterprise Support,Dave Bautista,Enterprise tier
+TXN801,6200.00,REF2024801,2024-08-01,Custom Development,Zoe Saldana,Development work
+TXN802,7100.00,REF2024802,2024-08-02,Integration Service,Bradley Cooper,API integration
+TXN803,8000.00,REF2024803,2024-08-03,Migration Project,Vin Diesel,Data migration
+TXN501,7200.00,REF2024501,2024-05-01,DUPLICATE TEST,Benedict Cumberbatch,Duplicate of TXN501
+TXN901,4300.00,REF2024901,2024-09-01,Maintenance Fee,Josh Brolin,Annual maintenance
+TXN902,5200.00,REF2024902,2024-09-02,Upgrade Fee,Michael Douglas,System upgrade
